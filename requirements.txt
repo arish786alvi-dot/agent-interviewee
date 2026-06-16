@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+sentence-transformers
+faiss-cpu
+transformers
+accelerate
+
+# NOTE: torch is intentionally left out of this file.
+# Install it separately with the CUDA-enabled build that matches your GPU
+# (see README.md) — a plain "pip install torch" can default to CPU-only.
